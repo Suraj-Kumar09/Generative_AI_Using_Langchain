@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chatbot - Professional Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI Chatbot Assistant</h1>
+  </header>
+
+  <aside id="sidebar">
+    <div id="new-chat-section">
+      <button id="new-chat-btn" onclick="alert('New Chat Started!')">+ New Chat</button>
+    </div>
+    <ul id="history-list">
+      <li>Chat 1</li>
+      <li>Chat 2</li>
+    </ul>
+  </aside>
+
+  <main id="main-content">
+    <div id="chat-container">
+      <div class="message bot">
+        <div class="message-bubble">
+          Hello! I'm your AI assistant. How can I help you today?
+        </div>
+        <div class="message-time">Now</div>
+      </div>
+    </div>
+
+    <div id="input-container">
+      <input type="text" id="message-input" placeholder="Type your message..." />
+      <button id="send-button">Send</button>
+    </div>
+  </main>
+</body>
+</html>

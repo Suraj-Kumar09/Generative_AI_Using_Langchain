@@ -1,0 +1,50 @@
+/* General body styling */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Snippet preview box */
+.snippet-box {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Full content area */
+.full-text-area {
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+/* Download button */
+.stDownloadButton>button {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin-top: 10px;
+}
+
+.stDownloadButton>button:hover {
+    background-color: #45a049;
+}
+
+/* Sidebar title */
+.stSidebar h1, .stSidebar h2 {
+    color: #333333;
+    font-weight: bold;
+}
+
+/* Subheaders */
+h2, h3 {
+    color: #333333;
+}
